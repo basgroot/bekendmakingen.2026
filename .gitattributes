@@ -1,0 +1,2 @@
+# Same bytes everywhere: no conversion of line endings on Windows.
+* text=auto eol=lf
